@@ -15,7 +15,7 @@ body{
     background-color: lightgreen;
 }
 body::-webkit-scrollbar{
-    background: rgb(31, 25, 25); 
+    background: rgb(42, 37, 37); 
     
 }
 ::-webkit-scrollbar-thumb {
